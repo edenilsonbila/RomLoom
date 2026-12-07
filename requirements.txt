@@ -1,0 +1,4 @@
+py7zr
+pyfatfs
+tkinterdnd2
+pyinstaller

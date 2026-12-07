@@ -1,0 +1,29 @@
+# Ambiente virtual e caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Artefatos do PyInstaller (publique o executável em Releases, não no repositório)
+build/
+dist/
+*.spec
+
+# Pacotes antigos de atualização e pastas geradas
+Atualizacao-*/
+SF3500 Gerenciador/
+SF3500 Jogos/
+RomLoom/
+
+# Imagens de cartão, backups e arquivos de teste
+*.img
+*.img.gz
+*.bin
+*.7z
+*.zip
+
+# Editor / sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
